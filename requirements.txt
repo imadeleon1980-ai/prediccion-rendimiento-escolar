@@ -1,0 +1,6 @@
+%%writefile requirements.txt
+streamlit
+pandas
+joblib
+numpy
+scikit-learn
